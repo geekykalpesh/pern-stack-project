@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# optional (recommended)
+.env.*
+dist/
+build/
+logs/
+*.log
+.DS_Store
